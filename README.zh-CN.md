@@ -135,6 +135,23 @@ server {
 
 ---
 
+## 赞助与支持
+
+如果 Wallet Central 对你的团队或业务有帮助，欢迎通过波场网络赞助支持开源维护：
+
+- **支持网络**：`TRON 波场网络 (TRC-20 / TRX)`（仅支持 TRON 网络资产收款，如 `USDT-TRC20` / `TRX`）
+- **赞助地址**：
+
+```text
+TAyjKbXhFkoiX3LfXjXXyiYJvs6tsq9uzu
+```
+
+<div align="center">
+  <img src="./docs/assets/sponsor-tron.png" alt="TRON 赞助收款二维码" width="260" />
+</div>
+
+---
+
 ## 开源协议
 
 本项目基于 **[MIT License](./LICENSE)** 开源。

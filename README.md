@@ -136,6 +136,23 @@ server {
 
 ---
 
+## Sponsor & Support
+
+If Wallet Central helps your team or product, consider supporting ongoing open-source development:
+
+- **Network:** `TRON (TRC-20 / TRX)` *(TRON network assets only, e.g., USDT-TRC20 / TRX)*
+- **Address:**
+
+```text
+TAyjKbXhFkoiX3LfXjXXyiYJvs6tsq9uzu
+```
+
+<div align="center">
+  <img src="./docs/assets/sponsor-tron.png" alt="TRON Sponsor QR Code" width="260" />
+</div>
+
+---
+
 ## License
 
 Released under the **[MIT License](./LICENSE)**.
