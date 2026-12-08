@@ -1,14 +1,14 @@
 {
-  "name": "ruoyi",
-  "version": "3.8.8",
-  "description": "Metawave热钱包管理",
-  "author": "若依",
+  "name": "wallet-central-admin-vue",
+  "version": "1.0.0",
+  "description": "Management console frontend for Wallet Central multi-chain custody system",
+  "author": "Wallet Central Contributors",
   "license": "MIT",
   "scripts": {
-    "dev": "vue-cli-service serve",
-    "build:prod": "vue-cli-service build",
-    "build:stage": "vue-cli-service build --mode staging",
-    "preview": "node build/index.js --preview",
+    "dev": "NODE_OPTIONS=--openssl-legacy-provider vue-cli-service serve",
+    "build:prod": "NODE_OPTIONS=--openssl-legacy-provider vue-cli-service build",
+    "build:stage": "NODE_OPTIONS=--openssl-legacy-provider vue-cli-service build --mode staging",
+    "preview": "NODE_OPTIONS=--openssl-legacy-provider node build/index.js --preview",
     "lint": "eslint --ext .js,.vue src"
   },
   "husky": {
@@ -23,17 +23,16 @@
     ]
   },
   "keywords": [
+    "wallet",
+    "blockchain",
+    "custody",
     "vue",
-    "admin",
-    "dashboard",
     "element-ui",
-    "boilerplate",
-    "admin-template",
-    "management-system"
+    "admin-console"
   ],
   "repository": {
     "type": "git",
-    "url": "https://gitee.com/y_project/RuoYi-Vue.git"
+    "url": "https://github.com/dhlyf666666/wallet-central-admin-vue.git"
   },
   "dependencies": {
     "@riophae/vue-treeselect": "0.4.0",
