@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgVue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#06281E"/>
+    </linearGradient>
+    <linearGradient id="lineVue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="gridVue" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" rx="20" fill="url(#bgVue)"/>
+  <rect width="1200" height="280" rx="20" fill="url(#gridVue)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="19" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <rect x="70" y="0" width="280" height="3" rx="1.5" fill="url(#lineVue)"/>
+
+  <rect x="70" y="36" width="270" height="26" rx="13" fill="#1E293B" stroke="#34D399" stroke-opacity="0.45"/>
+  <circle cx="88" cy="49" r="4" fill="#34D399"/>
+  <text x="100" y="54" fill="#E2E8F0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" font-weight="600" letter-spacing="0.5">WEB VISUALIZATION DASHBOARD</text>
+
+  <text x="70" y="116" fill="#F8FAFC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif" font-size="46" font-weight="800">Wallet Central Console</text>
+  <text x="70" y="156" fill="#CBD5E1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif" font-size="20" font-weight="600">面向交易所与支付机构的 18 链资金托管可视化运营工作台</text>
+  <text x="70" y="186" fill="#94A3B8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="14">Vue 2.6  ·  Element UI 2.15  ·  Real-Time Ledger Inspection  ·  Excel Financial Export  ·  Node 16 ~ 22+ Ready</text>
+
+  <g transform="translate(70, 214)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="150" height="34" rx="8" fill="#1E293B" stroke="#475569"/><text x="75" y="22" text-anchor="middle" fill="#34D399">全链资产实时总览</text>
+    <rect x="162" y="0" width="156" height="34" rx="8" fill="#1E293B" stroke="#475569"/><text x="240" y="22" text-anchor="middle" fill="#38BDF8">充提归集全链路追踪</text>
+    <rect x="330" y="0" width="156" height="34" rx="8" fill="#1E293B" stroke="#475569"/><text x="408" y="22" text-anchor="middle" fill="#A5B4FC">Gas 补给明细核对</text>
+    <rect x="498" y="0" width="166" height="34" rx="8" fill="#1E293B" stroke="#475569"/><text x="581" y="22" text-anchor="middle" fill="#FBBF24">财务报表一键导出</text>
+  </g>
+</svg>
