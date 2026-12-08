@@ -9,14 +9,6 @@
           @keyup.enter.native="handleQuery"
         />
       </el-form-item>
-      <el-form-item label="私钥" prop="privateKey">
-        <el-input
-          v-model="queryParams.privateKey"
-          placeholder="请输入私钥"
-          clearable
-          @keyup.enter.native="handleQuery"
-        />
-      </el-form-item>
       <el-form-item label="创建时间" prop="ctime">
         <el-date-picker clearable
           v-model="queryParams.ctime"
@@ -50,16 +42,6 @@
     </el-form>
 
     <el-row :gutter="10" class="mb8">
-      <el-col :span="1.5">
-        <el-button
-          type="primary"
-          plain
-          icon="el-icon-plus"
-          size="mini"
-          @click="handleAdd"
-          v-hasPermi="['wallet:address:add']"
-        >新增</el-button>
-      </el-col>
       <el-col :span="1.5">
         <el-button
           type="success"
@@ -99,7 +81,11 @@
       <el-table-column type="selection" width="55" align="center" />
       <el-table-column label="id" align="center" prop="id" />
       <el-table-column label="地址" align="center" prop="address" />
-      <el-table-column label="私钥" align="center" prop="privateKey" />
+      <el-table-column label="密钥托管状态" align="center" width="180">
+        <template>
+          <el-tag type="success" size="mini">AES-256-GCM 冷库隔离</el-tag>
+        </template>
+      </el-table-column>
       <el-table-column label="创建时间" align="center" prop="ctime" width="180">
         <template slot-scope="scope">
           <span>{{ parseTime(scope.row.ctime, '{y}-{m}-{d}') }}</span>
@@ -143,14 +129,11 @@
       @pagination="getList"
     />
 
-    <!-- 添加或修改地址对话框 -->
+    <!-- 修改地址元数据对话框 -->
     <el-dialog :title="title" :visible.sync="open" width="500px" append-to-body>
       <el-form ref="form" :model="form" :rules="rules" label-width="80px">
         <el-form-item label="地址" prop="address">
-          <el-input v-model="form.address" placeholder="请输入地址" />
-        </el-form-item>
-        <el-form-item label="私钥" prop="privateKey">
-          <el-input v-model="form.privateKey" placeholder="请输入私钥" />
+          <el-input v-model="form.address" disabled />
         </el-form-item>
         <el-form-item label="创建时间" prop="ctime">
           <el-date-picker clearable
