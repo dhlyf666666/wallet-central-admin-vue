@@ -80,10 +80,12 @@
     <el-table v-loading="loading" :data="addressList" @selection-change="handleSelectionChange">
       <el-table-column type="selection" width="55" align="center" />
       <el-table-column label="id" align="center" prop="id" />
-      <el-table-column label="地址" align="center" prop="address" />
-      <el-table-column label="密钥托管状态" align="center" width="180">
+      <el-table-column label="地址" align="center" prop="address" min-width="260" />
+      <el-table-column label="HD 派生路径" align="center" prop="hdPath" width="170" />
+      <el-table-column label="公钥指纹" align="center" prop="keyFingerprint" width="150" />
+      <el-table-column label="密钥托管架构" align="center" width="190">
         <template>
-          <el-tag type="success" size="mini">AES-256-GCM 冷库隔离</el-tag>
+          <el-tag type="success" size="mini">Keystore V3 · 零私钥入库</el-tag>
         </template>
       </el-table-column>
       <el-table-column label="创建时间" align="center" prop="ctime" width="180">
