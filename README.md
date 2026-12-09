@@ -134,6 +134,8 @@ server {
 }
 ```
 
+> For end-to-end deployment and business API integration across the entire stack, see **[🚀 Step-by-Step Deployment Guide (DEPLOYMENT.md)](https://github.com/dhlyf666666/wallet-central/blob/main/docs/DEPLOYMENT.md)** and **[📘 Full API Guide (API.md)](https://github.com/dhlyf666666/wallet-central/blob/main/docs/API.md)**.
+
 ---
 
 ## Sponsor & Support
