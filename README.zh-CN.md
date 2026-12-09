@@ -133,7 +133,7 @@ server {
 }
 ```
 
-> 整套冷热钱包与后台的从零部署教程及业务对接接口，请直接阅读主仓库：**[🚀 手把手保姆级部署手册 (DEPLOYMENT.md)](https://github.com/dhlyf666666/wallet-central/blob/main/docs/DEPLOYMENT.md)** · **[📘 接口与业务对接全手册 (API.md)](https://github.com/dhlyf666666/wallet-central/blob/main/docs/API.md)**
+> 完整的冷热钱包集群部署流程与上下游业务集成契约，请参阅主仓库：**[🚀 部署与运维配置指南 (DEPLOYMENT.md)](https://github.com/dhlyf666666/wallet-central/blob/main/docs/DEPLOYMENT.md)** · **[📘 API 接口与业务集成参考手册 (API.md)](https://github.com/dhlyf666666/wallet-central/blob/main/docs/API.md)**
 
 ---
 
