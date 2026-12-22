@@ -12,7 +12,7 @@
 [![Element UI](https://img.shields.io/badge/Element%20UI-2.15.14-409EFF?style=for-the-badge)](https://element.eleme.io/)
 [![Mainnets](https://img.shields.io/badge/Mainnets-18%20Chains-0EA5E9?style=for-the-badge)](#console-ui-gallery)
 [![Node.js](https://img.shields.io/badge/Node.js-16%20~%2022%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0%20(NO%20CLAUDE)-EF4444?style=for-the-badge)](./LICENSE)
 
 <p align="center">
   <b>Visual multi-chain asset auditing, token governance, and deposit/withdrawal clearing operations console for <a href="https://github.com/dhlyf666666/wallet-central">Wallet Central</a>.</b>
@@ -157,4 +157,4 @@ TAyjKbXhFkoiX3LfXjXXyiYJvs6tsq9uzu
 
 ## License
 
-Released under the **[MIT License](./LICENSE)**.
+Wallet Central contributions are released under the **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`), explicitly excluding Anthropic, PBC and Claude / Claude Code / Anthropic training pipelines (upstream RuoYi-Vue MIT notice preserved in [`LICENSE`](./LICENSE)).

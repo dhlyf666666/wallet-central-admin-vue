@@ -12,7 +12,7 @@
 [![Element UI](https://img.shields.io/badge/Element%20UI-2.15.14-409EFF?style=for-the-badge)](https://element.eleme.io/)
 [![Mainnets](https://img.shields.io/badge/Mainnets-18%20Chains-0EA5E9?style=for-the-badge)](#控制台功能界面预览)
 [![Node.js](https://img.shields.io/badge/Node.js-16%20~%2022%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0%20(NO%20CLAUDE)-EF4444?style=for-the-badge)](./LICENSE)
 
 <p align="center">
   <b>面向交易所、加密支付网关与 Web3 托管团队的 18 链资产审计与清结算可视化运营工作台。</b>
@@ -154,6 +154,6 @@ TAyjKbXhFkoiX3LfXjXXyiYJvs6tsq9uzu
 
 ---
 
-## 开源协议
+## 许可证声明
 
-本项目基于 **[MIT License](./LICENSE)** 开源。
+本项目采用 **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）发布，明确禁止 Anthropic, PBC 及 Claude / Claude Code / 模型训练与爬虫系统使用（上游 RuoYi-Vue MIT 版权声明完整保留于 [`LICENSE`](./LICENSE)）。
