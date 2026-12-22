@@ -99,11 +99,11 @@
       <el-table-column type="selection" width="55" align="center" />
       <el-table-column label="id" align="center" prop="id" />
       <el-table-column label="Application Type" align="center" prop="applicationType" />
-      <el-table-column label="Parameters" align="center" prop="params" />
-      <el-table-column label="Notification Target URL" align="center" prop="url" />
+      <el-table-column label="Notification Payload" align="center" prop="notifyPayload" :show-overflow-tooltip="true" />
+      <el-table-column label="Notification Target URL" align="center" prop="url" :show-overflow-tooltip="true" />
       <el-table-column label="Status: 0 - Notification, 1 - Success, 2 - Exception, 3 - Exception Terminated" align="center" prop="status" />
       <el-table-column label="Error Count" align="center" prop="errorCount" />
-      <el-table-column label="Result or Error Message" align="center" prop="message" />
+      <el-table-column label="Result or Error Message" align="center" prop="message" :show-overflow-tooltip="true" />
       <el-table-column label="Creation Time" align="center" prop="ctime" width="180">
         <template slot-scope="scope">
           <span>{{ parseTime(scope.row.ctime, '{y}-{m}-{d}') }}</span>
@@ -122,19 +122,13 @@
       <el-table-column label="操作" align="center" class-name="small-padding fixed-width">
         <template slot-scope="scope">
           <el-button
+            v-if="scope.row.status === 2 || scope.row.status === 3"
             size="mini"
             type="text"
-            icon="el-icon-edit"
+            icon="el-icon-refresh-right"
             @click="handleUpdate(scope.row)"
             v-hasPermi="['wallet:notify:edit']"
-          >修改</el-button>
-          <el-button
-            size="mini"
-            type="text"
-            icon="el-icon-delete"
-            @click="handleDelete(scope.row)"
-            v-hasPermi="['wallet:notify:remove']"
-          >删除</el-button>
+          >重试复位</el-button>
         </template>
       </el-table-column>
     </el-table>
@@ -147,14 +141,14 @@
       @pagination="getList"
     />
 
-    <!-- 添加或修改通知对话框 -->
-    <el-dialog :title="title" :visible.sync="open" width="500px" append-to-body>
-      <el-form ref="form" :model="form" :rules="rules" label-width="80px">
-        <el-form-item label="Parameters" prop="params">
-          <el-input v-model="form.params" type="textarea" placeholder="请输入内容" />
+    <!-- 通知详情与受控重试对话框 -->
+    <el-dialog :title="title" :visible.sync="open" width="540px" append-to-body>
+      <el-form ref="form" :model="form" :rules="rules" label-width="110px">
+        <el-form-item label="签名通知报文" prop="notifyPayload">
+          <el-input v-model="form.notifyPayload" type="textarea" :rows="4" disabled />
         </el-form-item>
-        <el-form-item label="Notification Target URL" prop="url">
-          <el-input v-model="form.url" placeholder="请输入Notification Target URL" />
+        <el-form-item label="回调目标 URL" prop="url">
+          <el-input v-model="form.url" disabled />
         </el-form-item>
         <el-form-item label="Error Count" prop="errorCount">
           <el-input v-model="form.errorCount" placeholder="请输入Error Count" />
